@@ -1,0 +1,598 @@
+    1  git commit -m "added q1 q2 and q3 to main"
+    2  git add q1.sh
+    3  git add q2.sh
+    4  nano q2.sh
+    5  nano q1.sh
+    6  git checkout Q12345
+    7  git add q1.sh q2.sh q3.sh
+    8  git commit -m "added q1 q2 q3 to main"
+    9  git push origin main
+   10  git checkout main
+   11  git pull orgign main
+   12  git pull origin main
+   13  # Stage the scripts
+   14  git add q1.sh q2.sh q3.sh q4.sh q5.sh
+   15  # Commit them directly to main
+   16  git commit -m "Add scripts q1 through q5 directly to main"
+   17  # Push directly to the remote main branch
+   18  git origin push main
+   19  # (or: git push origin main)
+   20  nano q2.sh
+   21  chmod +x q2.sh
+   22  ./q2.sh
+   23  nano q3.sh
+   24  chmod +x q3.sh
+   25  ./q3.sh
+   26  ./q4.sh
+   27  git checkout main
+   28  git rm q6.sh q9.sh
+   29  git push origin main --Force
+   30  git push origin main --force
+   31  git rm q6.sh
+   32  git commit -m "remove q6 and q9"
+   33  git push origin main --force
+   34  git add q2.sh q3.sh
+   35  git commit -m "added q2 and q3"
+   36  git push origin main
+   37  nano q8.sh
+   38  git add q8.sh
+   39  git commit -m "add q8.sh"
+   40  git push origin main
+   41  chmod +x q8.sh
+   42  ./q8.sh
+   43  nano q9.sh
+   44  chmod +x q9.sh
+   45  ./q9.sh
+   46  git branch -a
+   47  nano q1.sh
+   48  nano q2.sh
+   49  nano q3.sh
+   50  nano q4.sh
+   51  nano q5.sh
+   52  ./q5.sh
+   53  gh issue list -R $(gh api user --jq '.login')/lab6
+   54  ./q5.sh
+   55  nano q5.sh
+   56  ./q5.sh
+   57  add q5.sh
+   58  git add q5.sh
+   59  git commit -m "update q5.sh"
+   60  git push origin main
+   61  git checkout Q12345
+   62  nano q5.sh
+   63  git add q5.sh
+   64  git commit -m "update q5.sh"
+   65  push origin Q12345
+   66  git push origin Q12345
+   67  git checkout main
+   68  ./q5.sh
+   69  nano q5.sh
+   70  git add q5.sh
+   71  git commit -m "updated q5.sh"
+   72  git push origin main
+   73  ./q5.sh
+   74  nano q5.sh
+   75  git add q5.sh
+   76  git commit -m "updated q5.ah"
+   77  git push origin main
+   78  ./q5.sh
+   79  nano q5.sh
+   80  git checkout Q12345
+   81  nano q5.sh
+   82  git add q5.sh
+   83  git commit -m "updated q5.sh"
+   84  git push origin Q12345
+   85  nano q6.sh
+   86  nano q7.sh
+   87  git checkout main
+   88  nano q7.sh
+   89  nano q8.sh
+   90  git init
+   91  nano count.sh
+   92  chmod +x count.sh
+   93  ,/count.sh
+   94  ./count.sh
+   95  echo 'echo "TEN"' > count10.sh
+   96  ./count.sh
+   97  ./count10.sh
+   98  chmod +x count10.sh
+   99  ./count10.sh
+  100  ,/count.sh
+  101  git clone pearse1104/CA1-MONDAY
+  102  git clone https://github.com/pearse1104/CA1-MONDAY/tree/main
+  103  git clone https://github.com/pearse1104/CA1-MONDAY
+  104  bash run.txt
+  105  cd pearse1104
+  106  cd CA1-MONDAY
+  107  bash rurme.txt
+  108  bash runme.txt
+  109  git log
+  110  git log -a
+  111  cd
+  112  echo "# devopsCA1" >> README.md
+  113  git init
+  114  git add README.md
+  115  git commit -m "first commit"
+  116  git branch -M main
+  117  git remote add origin git@github.com:ReeceLawlorDriver/devopsCA1.git
+  118  git push -u origin main
+  119  git clone https://github.com/pearse1104/CA1-MONDAY
+  120  git remote add origin git@github.com:ReeceLawlorDriver/devopsCA1.git
+  121  git remote add origin pearse1104/CA1-MONDAY
+  122  git remote add origin git@github.com:ReeceLawlorDriver/devopsCA1.git
+  123  git branch -M main
+  124  git push -u origin main
+  125  git pull runme.txt
+  126  devopsCA1
+  127  cd devopsCA1
+  128  mkdir devopsCA1
+  129  cd devopsCA1
+  130  git clone https://github.com/ReeceLawlorDriver/devopsCA1
+  131  git clone https://github.com/pearse1104/CA1-MONDAY
+  132  git log
+  133  git add runme.txt
+  134  git add.
+  135  me.txt
+  136  bash runme.txt
+  137  cd
+  138  cd CA1-MONDAY
+  139  git clone ReeceLawlorDriver/devopsCA1
+  140  ./runme.txt
+  141  chmod +x runme.txt
+  142  ./runme.tx
+  143  ./runme.txt
+  144  git add me.txt
+  145  git commit -m "me txt"
+  146  git push origin main
+  147  cd
+  148  cd devopsCA1
+  149  git add runme.txt
+  150  git add runme
+  151  git pull runme.txt
+  152  git remote add origin pearse1104/CA1-MONDAY
+  153  git add runme.txt
+  154  cd
+  155  cd x00220250
+  156  clear
+  157  mkdir CA1part2
+  158  cd CA1part2
+  159  git clone https://github.com/pearse1104/X00220250
+  160  git init
+  161  git clone https://github.com/pearse1104/X00220250
+  162  cd devopsCA1
+  163  git clone git@github.com:pearse1104/X00220250
+  164  git clone https://github.com/ReeceLawlorDriver/devopsProj
+  165  gh auth login
+  166  mkdir lab9 cd lab9
+  167  cd lab9
+  168  git init
+  169  gh repo create lab9 --public --source=. --remote=origin
+  170  gh repo view
+  171  gh label create "EPIC" --color "800080" --description "Epic level issue"
+  172  gh issue create --title "do lab9" --body "Epic issue tracking lab9 completion." --label "EPIC"
+  173  gh issue create --title "create validate-data script" --body "Issue for validation script." --label "enhancement" --assignee "@me"
+  174  nano validate-data.sh
+  175  chmod +x validate-data.sh
+  176  bash validate-data.sh "pearse mccarthy" "0831122334"
+  177  bash validate-data.sh "pearse mccarthy" "08311223344"
+  178  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  179  gh issue create --title "create yaml test script" --body "Issue for GitHub Actions YAML workflow." --label "enhancement" --assignee "@me"
+  180  mkdir -p .github/workflows
+  181  nano .github/workflows/basictests.yml
+  182  git add .
+  183  git commit -m "Add validate-data script and GitHub Actions workflow"
+  184  git branch -M main
+  185  git push -u origin main
+  186  gh issue create --title "create project board view" --body "project board view." --label "enhancement" --assignee "@me"
+  187  git checkout -b test
+  188  nano validate-data.sh
+  189  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  190  nano .github/workflows/basictests.yml
+  191  git add .
+  192  git commit -m "Update name length to 20 and update workflow branches"
+  193  git push origin test
+  194  history > history.txt
+  195  nano history.txt
+  196  history 30 > history.txt
+  197  nano history.txt
+  198  history 32 > history.txt
+  199  nano history.txt
+  200  history 38 > history.txt
+  201  nano history.txt
+  202  history 38 > history.txt
+  203  nano history.txt
+  204  history 50 > history.txt
+  205  git add history.txt
+  206  git commit -m "Add filtered command history"
+  207  git push origin test
+  208  git checkout main
+  209  git merge test
+  210  git push origin main
+  211  nano .github/workflows/basictests.yml
+  212  git checkout main
+  213  git merge test
+  214  git push origin main
+  215  git add .
+  216  git commit -m "Update name length to 20 and update workflow branches"
+  217  git push origin test
+  218  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  219  nano validate-data.sh
+  220  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  221  nano validate-data.sh
+  222  nano .github/workflows/basictests.yml
+  223  git add .github/workflows/basictests.yml
+  224  git commit -m "Fix Test 3 input string length for updated script limit"
+  225  git push origin test
+  226  nano validate-data.sh
+  227  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  228  bash validate-data.sh "pearseT mccarthy extra" "0831122334"
+  229  nano .github/workflows/basictests.yml
+  230  git add .
+  231  git commit -m "Fix Test 3 string length to ensure FAIL output"
+  232  git push origin test
+  233  ./validate-data.sh "pearseT mccarthy extra long" "0831122334"
+  234  ps
+  235  ps-
+  236  -sp
+  237  -ps
+  238  cd docker-bash dir
+  239  cd docker-bash
+  240  ps
+  241  ls
+  242  docker built -t bash
+  243  docker build -t bash.
+  244  docker build -t bash .
+  245  docker run -t bash
+  246  cd
+  247  cd docker-your-bash
+  248  ls
+  249  nano urhellow.sh
+  250  docker build -t bash .
+  251  docker build -t ur-bash .
+  252  cd
+  253  cd docker-bash
+  254  ls
+  255  nano dockerfile
+  256  cd
+  257  cd docker-your-bash
+  258  nano docker-file
+  259  cd
+  260  cd docker-bash
+  261  nano dockerfile
+  262  cd
+  263  cd docker-your-bash
+  264  nano docker-file
+  265  docker build -t ur-bash .
+  266  docker info
+  267  ls
+  268  mv docker-file Dockerfile
+  269  ls
+  270  docker build -t ur-bash .
+  271  docker run -t ur-bash
+  272  docker run --rm ur-bash
+  273  nano Dockerfile
+  274  docker run -t ur-bash
+  275  docker run --rm ur-bash
+  276  docker build -t ur-bash .
+  277  docker run --rm ur-bash
+  278  nano Dockerfile
+  279  docker build -t ur-bash .
+  280  docker run --rm ur-bash
+  281  docker run -t ur-bash
+  282  sed -i -e 's/\r$//' urhellow.sh
+  283  docker build --no-cache -t ur-bash .
+  284  docker run --rm ur-bash
+  285  head -n 1 urhellow.sh
+  286  nano urhellow.sh
+  287  docker build --no-cache -t ur-bash .
+  288  docker run --rm ur-bash
+  289  cd
+  290  ls
+  291  docker-bash
+  292  cd docker-bash
+  293  ls
+  294  nano hellow.sh
+  295  cd
+  296  cd docker-your-bash
+  297  docker run --rm ur-bash
+  298  cd
+  299  cd py2test
+  300  cd docker-py2test
+  301  ls
+  302  nano dockerfile
+  303  docker build -t py2test .
+  304  docker run -t py2test
+  305  cd
+  306  cd docker-py3test
+  307  ls
+  308  nano dockerfile
+  309  cd
+  310  cd docker-py2test
+  311  nano dockerfile
+  312  cd
+  313  cd docker-py3test
+  314  nano dockerfile
+  315  nano main.py
+  316  docker build -t py3test .
+  317  docker run -t py3test
+  318  docker ps -a
+  319  docker image
+  320  docker images
+  321  ls
+  322  docker ps -a
+  323  cd docker-py3test
+  324  docker ps -a
+  325  docker image
+  326  docker images
+  327  nano dockerfile
+  328  ls
+  329  nano dockerfile
+  330  docker run -t py3test
+  331  docker build -t py3test .
+  332  docker run -t py3test
+  333  ls
+  334  ps -a
+  335  ps
+  336  docker ps
+  337  docker ps -a
+  338  cd
+  339  cd docker-pytest2
+  340  cd docker-py2test
+  341  docker build -t py2test .
+  342  docker run -t py2test
+  343  cd
+  344  ls
+  345  cd docker-bash
+  346  docker build -t bash
+  347  ls
+  348  dockerfile
+  349  nano dockerfile
+  350  docker build -t bash .
+  351  docker run -t bash
+  352  cd
+  353  cd docker-your-bash
+  354  docker build -t ur-bash .
+  355  docker run -t ur-bash
+  356  ps -a
+  357  docker ps -a
+  358  cd
+  359  docker run -it ubuntu bash
+  360  cd d168
+  361  docker exec -it d168
+  362  docker exec -it d168 /bash
+  363  docker ps -a
+  364  docker exec -it d169 /bash
+  365  docker exec -it d169 
+  366  docker exec -it d169 /bin
+  367  docker start d169
+  368  docker exec -it d169 /bin
+  369  docker exec -it d169 /bash
+  370  docker exec -it d169 
+  371  docker start d169
+  372  docker ps -a
+  373  docker exec -it d169 bash
+  374  docker start hab
+  375  docker ps -a
+  376  docker start b69
+  377  docker start b3a
+  378  docker start 35d
+  379  docker start c7
+  380  docker start d1
+  381  docker ps -a
+  382  docker exec -it d169 bash
+  383  ifconfig
+  384  ping 172.17.0.1
+  385  docker exec -it c1 bash
+  386  docker exec -it c7 bash
+  387  docker ps -a
+  388  docker start b6
+  389  docker exec -it b6 bash
+  390  docker start ps -a
+  391  docker ps -a
+  392  docker stop d1 bash
+  393  docker ps -a
+  394  docker start c7 bash
+  395  docker start c7
+  396  docker ps -a
+  397  docker start c7 python
+  398  docker start c7 python ./main.py
+  399  docker start -ai c7
+  400  history
+  401  docker ps -a
+  402  docker run -it --entrypoint sh py3test
+  403  docker start -it --entrypoint sh py3test
+  404  ls
+  405  mkdir lab11 && cd lab11
+  406  nano index.html
+  407  mkdir -p .github/workflows
+  408  nano .github/workflows/cicd.yml
+  409  git init
+  410  git branch -M main
+  411  git remote add origin https://github.com/<your-username>/lab11.git
+  412  git add .
+  413  git commit -m "cicd v1"
+  414  git push -u origin main
+  415  git init
+  416  git branch -M main
+  417  git remote add origin https://github.com/ReeceLawlorDriver/lab11.git
+  418  git add .
+  419  git commit -m "cicd v1"
+  420  git push -u origin main
+  421  git branch -M main
+  422  git remote add origin https://github.com/ReeceLawlorDriver/lab11.git
+  423  git add .
+  424  git commit -m "cicd v1"
+  425  git push -u origin main
+  426  git remote set-url origin git@github.com:ReeceLawlorDriver/lab11.git
+  427  git push -u origin main
+  428  nano .github/workflows/cicd.yml
+  429  nano index.html
+  430  git add .
+  431  git commit -m "cicd v2"
+  432  git push origin main
+  433  nano index.html
+  434  git add .
+  435  git commit -m "cicd-v3"
+  436  git push origin main
+  437  git status
+  438  git log -n 2 --oneline
+  439  ls -la .github/workflows/cicd.yml
+  440  git add -f .github/
+  441  git status
+  442  git commit -m "cicd v2"
+  443  git push origin main
+  444  git commit -m "cicd-v3"
+  445  git push origin main
+  446  cat << 'EOF' > index.html
+  447  <!DOCTYPE html>
+  448  <html lang="en">
+  449  <head>
+  450    <meta charset="UTF-8" />
+  451    <title>CD Lab</title>
+  452  </head>
+  453  <body>
+  454    <h1>Hello from CD lab</h1>
+  455  </body>
+  456  </html>
+  457  EOF
+  458  git add index.html
+  459  git commit -m "fix index.html"
+  460  git push origin main
+  461  nano index.html
+  462  git add index.html
+  463  git commit -m "fix index.html"
+  464  git push origin main
+  465  nano .github/workflows/cicd.yml
+  466  git add .
+  467  git commit -m "cicd-v3"
+  468  git push origin main
+  469  git add .github/workflows/cicd.yml
+  470  git commit -m "fix .github"
+  471  git push origin main
+  472  nano .github/workflows/cicd.yml
+  473  nano index.html
+  474  git add index.html
+  475  git commit -m "cicd-v3"
+  476  git push origin main
+  477  nano .github/workflows/cicd.yml
+  478  git add .github/workflows/cicd.yml
+  479  git commit -m "cicd-v3"
+  480  git push origin main
+  481  nano .github/workflows/cicd.yml
+  482  git add .github/workflows/cicd.yml
+  483  git commit -m "cicd-v3"
+  484  git push origin main
+  485  sed -i '/cat << /d' .github/workflows/cicd.yml
+  486  sed -i '/^EOF$/d' .github/workflows/cicd.yml
+  487  nano .github/workflows/cicd.yml
+  488  git add .github/workflows/cicd.yml
+  489  git commit -m "cicd-v3"
+  490  git push origin main
+  491  nano .github/workflows/bash-ci.yml
+  492  nano .github/workflows/cicd.yml
+  493  git add .github/workflows/
+  494  git commit -m "add bash-ci and html path filter"
+  495  git push origin main
+  496  nano hello.sh
+  497  git add .
+  498  git commit -m "add bash and .shfile"
+  499  git push origin main
+  500  git clone git@github.com:ReeceLawlorDriver/DevOpsCA2q1.git
+  501  ls
+  502  git add index.html
+  503  git commit -m "indexQ1"
+  504  git push origin main
+  505  git add cicd.yml
+  506  git commit -m "added yml"
+  507  git push origin main
+  508  git clone git@github.com:ReeceLawlorDriver/DevOpsCA2q1.git
+  509  echo "# DevOpsCA2q1" >> README.md
+  510  git init
+  511  git add README.md
+  512  git commit -m "first commit"
+  513  git branch -M main
+  514  git remote add origin https://github.com/ReeceLawlorDriver/DevOpsCA2q1.git
+  515  git push -u origin main
+  516  git clone https://github.com/ReeceLawlorDriver/DevOpsCA2q1.git
+  517  git add .
+  518  git clone https://github.com/ReeceLawlorDriver/DevOpsCA2q1.git
+  519  git clone git@github.com:ReeceLawlorDriver/DevOpsCA2q1.git
+  520  git remote add origin https://github.com/ReeceLawlorDriver/DevOpsCA2q1.git
+  521  git branch -M main
+  522  git push -u origin main
+  523  echo "# DevOpsCA2q1" >> README.md
+  524  git init
+  525  git add README.md
+  526  git commit -m "first commit"
+  527  git branch -M main
+  528  git remote add origin git@github.com:ReeceLawlorDriver/DevOpsCA2q1.git
+  529  git push -u origin main
+  530  ls
+  531  mkdir DevOpsCA2q1
+  532  cd DevOpsCA2q1
+  533  git add .
+  534  git commit -m "yml and index"
+  535  git add index.html
+  536  ls
+  537  cd
+  538  mv index.html DevOpsCA2q1
+  539  cd DevOpsCA2q1
+  540  ls
+  541  cd
+  542  mv cicd.yml DevOpsCA2q1
+  543  cd DevOpsCA2q1
+  544  git add index.html
+  545  git commit -m "added html"
+  546  git push origin main
+  547  git add cicd.yml
+  548  git commit -m "added yml"
+  549  git push origin main
+  550  nano index.html
+  551  whoami > me.txt
+  552  nano me.txt
+  553  history > history.txt
+  554  git add .
+  555  git commit -m "added history and me.txt"
+  556  git push origin main
+  557  git clone git@github.com:ReeceLawlorDriver/DevOpsCA2q2.git
+  558  ls
+  559  cd DevOpsCA2q2
+  560  ls
+  561  cd
+  562  ls
+  563  mv hello.sh DevOpsCA2q2
+  564  mv bash-ci.yml DevOpsCA2q2
+  565  mv index (1).html DevOpsCA2q2
+  566  mv index(1).html DevOpsCA2q2
+  567  ls
+  568  mv index_(1).html DevOpsCA2q2
+  569  mv 'index (1).html' DevOpsCA2q2
+  570  cd DevOpsCA2q2
+  571  ls
+  572  nano 'index (1).html
+  573  nano 'index (1).html'
+  574  git add .
+  575  git commit -m "committed index,yml and hello file"
+  576  git push origin main
+  577  nano bash-ci.yml
+  578  git add .
+  579  git commit -m "updated yml file"
+  580  git push origin main
+  581  git checkout --help
+  582  git checkout -d BASH-CI
+  583  git create -d BASH-CI
+  584  git --help
+  585  git create branch BASH-CI
+  586  git branch BASH-CI
+  587  git add .
+  588  git commit -m "added branch"
+  589  git checkout BASH-CI
+  590  nano hello.sh
+  591  git add .
+  592  git commit -m "changed hello file"
+  593  git push origin BASH-CI
+  594  git checkout main
+  595  git merge BASH-CI
+  596  git push origin main
+  597  whoami > me.txt
+  598  history > history.txt
