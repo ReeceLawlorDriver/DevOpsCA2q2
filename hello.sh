@@ -1,1 +1,1 @@
-echo ca2 bash CD AI from Pearse
+echo CA2 bash CD AI from Pearse
